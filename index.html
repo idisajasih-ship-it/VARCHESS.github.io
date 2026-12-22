@@ -220,8 +220,9 @@ function ai(){
   if(Math.random()<(950-r)/1400)return pk(LM);
   return think(S,r<900?1:r<1700?2:r<2400?3:r<3500?4:20,r<3500?1500:Math.min(3000,1500+(r-3500)*.43),Math.max(0,(2100-r)/10),r>=900)}
 
-const key=X=>X.b.join('')+X.w+X.c+X.ep;
-const ins=b=>{const o=b.filter(x=>x&&x.toLowerCase()!=='k');return !o.length||(o.length===1&&'nb'.includes(o[0].toLowerCase()))};
+const key=X=>{let e=-1;if(X.ep>=0){const q=X.ep+(X.w?8:-8);if([-1,1].some(d=>(q+d>>3)===(q>>3)&&X.b[q+d]===(X.w?'P':'p')))e=X.ep}return X.b.map(x=>x||'.').join('')+X.w+X.c+e};
+const ins=b=>{const o=[];b.forEach((x,i)=>{if(x&&x.toLowerCase()!=='k')o.push([x.toLowerCase(),((i>>3)+(i&7))%2])});return !o.length||(o.length===1&&'nb'.includes(o[0][0]))||o.every(p=>p[0]==='b'&&p[1]===o[0][1])};
+const noMate=(b,w)=>{const o=b.filter(x=>x&&(x<'a')===w&&x.toLowerCase()!=='k');return !o.length||(o.length===1&&'nb'.includes(o[0].toLowerCase()))};
 
 function play(m){
   if(LS||(PZ&&!pzCheck(m)))return;
@@ -324,7 +325,7 @@ $('nw').onclick=()=>PZ?pzStart(PZ.i):LS?lessonStart(LS.i):fresh();$('mn').onclic
 setInterval(()=>{
   const n=Date.now(),i=S.w?0:1;
   if(!res&&base&&M.length>=2&&!$('v-game').hidden){tm[i]-=(n-lt)/1000;
-    if(tm[i]<=0){tm[i]=0;res=(S.w?'Putih':'Hitam')+' kehabisan waktu. '+(S.w?'Hitam':'Putih')+' menang';draw()}}
+    if(tm[i]<=0){tm[i]=0;res=noMate(S.b,!S.w)?'Remis: waktu habis, lawan tidak cukup material untuk skakmat':(S.w?'Putih':'Hitam')+' kehabisan waktu. '+(S.w?'Hitam':'Putih')+' menang';draw()}}
   lt=n;clk()},200);
 
 const FN='Andi Budi Citra Dewi Eka Fajar Gita Hadi Indra Joko Kirana Laras Mira Nadia Oka Putri Qori Rangga Sari Tegar Umar Vina Wawan Yoga Zahra Alex Maria Ivan Chen Sofia'.split(' ');
