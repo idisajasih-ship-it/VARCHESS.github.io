@@ -90,6 +90,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--ac)}input[type=ra
 .sw{display:flex;gap:8px}.sw button{width:34px;height:34px;padding:0;border-radius:50%;border:3px solid transparent}.sw button.on{border-color:var(--ac)}
 .vw p.t{color:var(--mut);font-weight:500;max-width:640px}
 footer{text-align:center;color:var(--mut);font-size:.8rem;margin-top:26px}
+#rk2{margin-top:10px;padding:8px 12px;border-radius:10px;background:#262422;color:#fff;font-size:14px}.rr{display:grid;grid-template-columns:1fr 48px 32px 48px;align-items:center;text-align:center;padding:3px 0}.rr span{text-align:left;font-weight:600}.rr i{width:26px;height:26px;margin:auto;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 12px system-ui}
 .bg{position:absolute;top:2%;right:2%;z-index:4;width:30%;height:30%;border-radius:50%;color:#fff;font:800 clamp(8px,2.3vw,13px)/1 system-ui;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.45)}
 u.fx{position:absolute;inset:8%;border-radius:50%;border:3px solid rgba(255,255,255,.95);z-index:4;pointer-events:none;text-decoration:none;animation:rg .5s ease-out forwards}
 u.fx.br{border-color:#1baca6;box-shadow:0 0 18px 6px #1baca6aa;animation-duration:.9s}
@@ -117,7 +118,7 @@ u.fx.br{border-color:#1baca6;box-shadow:0 0 18px 6px #1baca6aa;animation-duratio
 <p class="sub">Catur online dengan 300 bot dari pemula sampai master, penilaian langkah Brilian sampai Blunder, jam catur, efek, dan suara.</p>
 <div class="cta"><button class="pr" data-a="bot">Lawan Bot</button><button data-a="two">Main 2 Pemain</button><button data-a="set">Pengaturan</button></div></div><div class="pvb" id="pv"></div></div>
 <div class="ft"><div class="card"><h3>300 bot</h3><p>Rating 250 sampai 7000, dari si Pemula sampai Sang Legenda.</p></div>
-<div class="card"><h3>Penilaian langkah</h3><p>Brilian !!, Hebat / Bagus !, Menarik !?, Meragukan ?!, Salah ?, dan Blunder ??.</p></div>
+<div class="card"><h3>Penilaian langkah</h3><p>Brilian !!, Bagus !, Rumit !?, Terbaik ★, Sangat Baik 👍, Baik ✓, Buku 📖, Tidak Akurat ?!, Kesalahan ?, Terlewat ✗, dan Blunder ??.</p></div>
 <div class="card"><h3>Jam catur</h3><p>3 menit, 5 menit, 10 menit, atau 15 | 10 dengan tambahan waktu.</p></div>
 <div class="card"><h3>Teka-teki dan belajar</h3><p>Teka-teki tanpa batas, serta pelajaran pembukaan, gambit, taktik, dan akhir permainan.</p></div><div class="card"><h3>Pelatih virtual</h3><p>Komentar tiap langkah dan petunjuk dari Coach Bima atau Master Arkan.</p></div><div class="card"><h3>Efek dan suara</h3><p>Bidak meluncur, efek makan dan skak, konfeti, serta suara sintetis.</p></div></div></section>
 <section id="v-bots" class="vw" hidden><h2>Pilih lawan</h2>
@@ -141,7 +142,7 @@ u.fx.br{border-color:#1baca6;box-shadow:0 0 18px 6px #1baca6aa;animation-duratio
 <section id="v-learn" class="vw" hidden><h2>Belajar catur</h2><p class="t">Pilih pelajaran, lalu gunakan tombol ‹ › di papan untuk melihat langkah demi langkah bersama pelatih.</p><div class="tb"><input type="search" id="lq" placeholder="Cari pelajaran… (mis. Alien)" aria-label="Cari pelajaran"></div><div id="ln"></div></section>
 <section id="v-coach" class="vw" hidden><h2>Pelatih</h2><p class="t">Pelatih memberi komentar tiap langkahmu, petunjuk langkah terbaik, dan membimbing teka-teki serta tutorial.</p><div class="ft" id="cl"></div></section>
 <section id="v-set" class="vw" hidden><h2>Pengaturan</h2><div class="card" id="sg"></div></section>
-<section id="v-rank" class="vw" hidden><h2>Daftar &amp; Peringkat</h2><div class="card"><p class="t" id="me"></p><div class="tb"><input type="search" id="uname" maxlength="16" placeholder="Nama pemain…" aria-label="Nama pemain"><button class="pr" id="reg">Daftar / Masuk</button></div><p class="t" id="net">Mode offline: peringkat hanya tersimpan di perangkat ini.</p></div><div class="ft" id="lb"></div></section>
+<section id="v-rank" class="vw" hidden><h2>Daftar &amp; Peringkat</h2><div class="card"><p class="t" id="me"></p><div class="tb"><input type="search" id="uname" maxlength="16" placeholder="Nama pemain…" aria-label="Nama pemain"><button class="pr" id="reg">Daftar / Masuk</button></div><p class="t">Akun dan peringkat tersimpan di perangkat ini saja.</p></div><div class="ft" id="lb"></div></section>
 <section id="v-about" class="vw" hidden><h2>Tentang VARCHESS</h2><div class="card"><p class="t">VARCHESS adalah game catur gratis yang berjalan penuh di browser. Penilaian langkah dihitung dengan pencarian 3 lapis: Brilian (!!) berarti pengorbanan jitu yang tetap menjaga posisi bagus, Hebat / Bagus (!) langkah kuat yang menjaga evaluasi, Menarik (!?) langkah spekulatif berpotensi taktis, Meragukan (?!) kurang presisi, Salah (?) menurunkan evaluasi secara signifikan, dan Blunder (??) kesalahan fatal.</p><p class="t">Gambar bidak: set cburnett oleh Colin M.L. Burnett (lisensi GPL/BSD/GFDL).</p><p class="t"><b>Pembuat: Alvaro S.A</b></p></div></section>
 <footer>VARCHESS · Catur untuk semua</footer>
 <script>
@@ -226,9 +227,9 @@ function play(m){
   if(LS||(PZ&&!pzCheck(m)))return;
   if(!PZ&&!ST.users[ST.user]&&(!vs||S.w===hw)){sel=-1;pend=null;return go2('peringkat')}
   m={...m};if(S.b[m.f].toLowerCase()==='p'&&(m.t<8||m.t>55))m.pr=m.pr||'q';
-  const s=san(S,m),w=S.w,cp=!!(S.b[m.t]||m.ep),cl=!ST.rate||PZ?null:BK[key(S)]&&BK[key(S)].has(m.f*64+m.t)?{k:'bk'}:!vs||w===hw?rate(S,m):null;
+  const s=san(S,m),w=S.w,cp=!!(S.b[m.t]||m.ep),cl=!ST.rate||PZ?null:BK[key(S)]&&BK[key(S)].has(m.f*64+m.t)?{k:'bk'}:rate(S,m);
   P.push(mk(S,m));M.push({f:m.f,t:m.t,s,cl});animNow=true;HT=null;
-  tm[w?0:1]+=inc;CK.push(tm.slice());sel=-1;lt=Date.now();upd();fx(m,cp,cl);xmCheck();if(PZ)pzNext()}
+  tm[w?0:1]+=inc;CK.push(tm.slice());sel=-1;lt=Date.now();upd();fx(m,cp,!vs||w===hw?cl:null);xmCheck();if(PZ)pzNext()}
 function upd(){
   S=P[P.length-1];vi=P.length-1;LM=all(S);
   if(!res){
@@ -257,9 +258,9 @@ function draw(){
     if(tg.has(s))cl+=(p||tg.get(s).ep)?' c':' t';
     return'<div class="'+cl+'" data-i="'+i+'">'+(i%8===0?'<i class="rk">'+(8-r)+'</i>':'')+(i>>3===7?'<i class="fl">'+'abcdefgh'[c]+'</i>':'')+(p?'<div class="pc '+PN(p)+(an&&lm&&lm.t===s?' mv" style="--dx:'+(dc(lm.f)-dc(lm.t))+';--dy:'+(dr(lm.f)-dr(lm.t))+'':'')+'"></div>':'')+(lm&&lm.cl&&lm.t===s?'<b class="bg" style="background:'+CL[lm.cl.k].c+'">'+CL[lm.cl.k].s+'</b>':'')+'</div>'}).join('');
   $('pt').innerHTML=bar(fl);$('pb').innerHTML=bar(!fl);clk();
-  const mb=k=>'<button data-v="'+(k+1)+'"'+(k+1===vi?' class="on"':'')+'>'+M[k].s+(M[k].cl&&/^([!?]|📖)/.test(CL[M[k].cl.k].s)?CL[M[k].cl.k].s:'')+'</button>';
+  const mb=k=>'<button data-v="'+(k+1)+'"'+(k+1===vi?' class="on"':'')+'>'+M[k].s+(M[k].cl&&/^([!?★✓✗]|📖|👍)/u.test(CL[M[k].cl.k].s)?CL[M[k].cl.k].s:'')+'</button>';
   let h='';for(let i=0;i<M.length;i+=2)h+='<div class="r"><i>'+(i/2+1)+'</i>'+mb(i)+(M[i+1]?mb(i+1):'<span></span>')+'</div>';
-  $('ml').innerHTML=h;if(live)$('ml').scrollTop=1e6;
+  $('ml').innerHTML=h;rekap();if(live)$('ml').scrollTop=1e6;
   $('st').textContent=res||(inC(S,S.w)?'Skak! ':'')+'Giliran '+(S.w?'Putih':'Hitam')+(vs&&S.w!==hw?' (komputer berpikir…)':'');
   if(PZ||LS)$('st').textContent=PZ?'Teka-teki '+(PZ.i+1)+': '+PZ.p.title+'. '+(res||'Giliran '+(S.w?'Putih':'Hitam')):LS.t+' (pakai tombol ‹ ›)';
   const ov=$('ov');
@@ -331,15 +332,22 @@ const TT=['si Pemula','si Santai','si Penasaran','si Gesit','si Cerdik','si Tang
 const EM=['🐣','🐥','🐢','🐰','🐼','🦊','🐯','🦉','🐺','🦅','🐬','🦈','🐲','🦁','🦄','🐙','🤖','👾','🧠','👑'];
 const BOTS=Array.from({length:300},(_,i)=>{const r=250+Math.round(i*6750/299);return{i,r,n:FN[(i*7+3)%30]+' '+TT[i/30|0],a:EM[(i*3)%20],d:r<900?1:r<1700?2:r<2400?3:4,nz:Math.max(2,(2100-r)/10),rp:Math.max(0,(950-r)/1400)}});
 let BOT=BOTS[40],CFG={vs:true,bot:BOTS[40],hw:true,tc:'600+0'},animNow=false;
-const CL={bk:{t:'Buku',s:'📖',c:'#a88865'},br:{t:'Brilian',s:'!!',c:'#1baca6'},gr:{t:'Hebat / Bagus',s:'!',c:'#81b64c'},tr:{t:'Menarik',s:'!?',c:'#5c8bb0'},in:{t:'Meragukan / Tidak Akurat',s:'?!',c:'#f7c631'},mi:{t:'Salah',s:'?',c:'#e58f2a'},bl:{t:'Blunder',s:'??',c:'#ca3431'}};
+const CL={br:{t:'Brilian',s:'!!',c:'#26c2a3'},gr:{t:'Bagus',s:'!',c:'#749bbf'},tr:{t:'Rumit',s:'!?',c:'#7b68ee'},be:{t:'Terbaik',s:'★',c:'#81b64c'},ex:{t:'Sangat Baik',s:'👍',c:'#81b64c'},go:{t:'Baik',s:'✓',c:'#95b776'},bk:{t:'Buku',s:'📖',c:'#d5a47d'},in:{t:'Tidak Akurat',s:'?!',c:'#f7c631'},mi:{t:'Kesalahan',s:'?',c:'#ffa459'},ms:{t:'Terlewat',s:'✗',c:'#ff7769'},bl:{t:'Blunder',s:'??',c:'#fa412d'}};
 const dc=s=>fl?7-(s&7):s&7,dr=s=>fl?7-(s>>3):s>>3;
+function rekap(){
+  let e=$('rk2');if(!e){e=document.createElement('div');e.id='rk2';$('ml').after(e)}
+  const n={};M.forEach((x,i)=>{if(x.cl){(n[x.cl.k]=n[x.cl.k]||[0,0])[i%2]++}});
+  e.hidden=!ST.rate||!Object.keys(n).length;
+  e.innerHTML='<div class="rr"><span></span><b>Putih</b><span></span><b>Hitam</b></div>'+Object.keys(CL).map(k=>{const v=n[k]||[0,0],c=CL[k].c;return'<div class="rr"><span>'+CL[k].t+'</span><b style="color:'+c+'">'+v[0]+'</b><i style="background:'+c+'">'+CL[k].s+'</i><b style="color:'+c+'">'+v[1]+'</b></div>'}).join('')}
 function rate(X,m){
   const ms=all(X),sc=ms.map(x=>-ng(mk(X,x),2,-1e9,1e9)),i=ms.findIndex(x=>x.f===m.f&&x.t===m.t),sp=sc[i],sb=Math.max(...sc),loss=sb-sp;
   const oth=Math.max(...sc.filter((_,j)=>j!==i),-1e9),p=X.b[m.f],t=p.toLowerCase(),cv=pv[(X.b[m.t]||'p').toLowerCase()]*(X.b[m.t]||m.ep?1:0);
   const sac=t!=='p'&&t!=='k'&&pv[t]>=3&&cv<pv[t]&&att(mk(X,m).b,m.t,!X.w);
-  let k=loss<=40?'gr':loss<=120?'in':loss<=300?'mi':'bl';
+  let k=loss<=5?'be':loss<=40?'ex':loss<=90?'go':loss<=150?'in':loss<=300?'mi':'bl';
+  if(loss>=150&&sb>=200&&sp>-100)k='ms';
+  if(loss<=5&&ms.length>1&&sb-oth>=150)k='gr';
   const Y=mk(X,m);
-  if(loss<=10&&sac&&sp>-100&&sb<500)k='br';else if(loss<=120&&(sac||(loss>10&&inC(Y,Y.w))))k='tr';
+  if(loss<=10&&sac&&sp>-100&&sb<500)k='br';else if(loss<=90&&(sac||(loss>5&&inC(Y,Y.w))))k='tr';
   return{k,loss}}
 const ST={snd:true,vol:.6,fx:true,anim:true,dots:true,rate:true,theme:'auto',board:'hijau',coach:'bima',solved:[],xm:[]};
 try{Object.assign(ST,JSON.parse(localStorage.getItem('vc')||'{}'))}catch(e){}
@@ -465,6 +473,7 @@ const LES=[
 const CO={bima:{n:'Coach Bima',a:'🧑‍🏫',d:'Komentator heboh: energik, penuh semangat, dan suka drama di setiap langkah.',q:'Ayo, tunjukkan langkah terbaikmu!'},arkan:{n:'Master Arkan',a:'🧙',d:'Ahli strategi: tenang, sabar, dan selalu berpikir jangka panjang.',q:'Catur adalah soal kesabaran dan rencana.'}};
 const TX={bima:{bk:['Langkah buku! Pembukaanmu rapi.'],tr:['Wih, menarik! Berani juga langkahmu!','Langkah nekat nih, seru ditonton!'],br:['BRILIAN! Kamu korbankan bidak dan posisimu tetap hebat!','WOW! Langkah level komentator, brilian banget!'],gr:['Hebat! Cuma ini langkah yang menyelamatkanmu!','Mantap! Langkah satu-satunya, dan kamu nemu!'],be:['Terbaik! Persis pilihan mesin!','Bersih! Langkah terbaik, lanjutkan!'],go:['Bagus, solid! Lanjut!','Oke banget, posisi tetap aman.'],in:['Hmm, kurang akurat. Masih ada yang lebih baik.','Agak melenceng, tapi tenang, belum fatal.'],mi:['Aduh, kesalahan! Hati-hati ya.','Waduh, posisimu memburuk!'],bl:['BLUNDER! Aduh, itu fatal!','Nooo, blunder besar! Tarik napas dulu.'],h:'Coba %s! Percaya deh.',w:'Belum tepat! Coba lagi, kamu pasti bisa.',s:'Mantap! Teka-teki beres!'},
 arkan:{bk:['Sesuai teori pembukaan.'],tr:['Langkah yang menarik. Pastikan hitunganmu lengkap.','Spekulatif, tetapi ada ide taktis di baliknya.'],br:['Pengorbanan yang indah. Kompensasinya melebihi materialnya.','Langkah brilian: kamu melihat jauh melampaui bidak.'],gr:['Langkah tunggal yang tepat. Ketelitian yang bagus.','Hanya ini jalan keluarnya, dan kamu menemukannya.'],be:['Langkah paling akurat. Pertahankan ritmenya.','Tepat. Kerja bidakmu harmonis.'],go:['Langkah yang sehat dan masuk akal.','Cukup baik. Posisi tetap seimbang.'],in:['Sedikit kurang presisi. Cari langkah yang memperbaiki bidak terlemahmu.','Ada opsi lebih baik; perhatikan keamanan raja dan pusat.'],mi:['Kesalahan. Periksa ancaman lawan sebelum melangkah.','Itu melemahkan posisimu. Hitung lebih dalam lain kali.'],bl:['Blunder. Tenang, evaluasi apa yang terlewat.','Kehilangan besar. Setiap partai mengajarkan sesuatu.'],h:'Pertimbangkan %s; itu memperbaiki posisimu.',w:'Belum tepat. Cari langkah yang memaksa.',s:'Benar. Polanya sudah kamu kuasai.'}};
+for(const c in TX){const t=TX[c];t.be=t.be||['Langkah terbaik!'];t.go=t.go||['Langkah yang baik.'];t.ex=['Sangat baik!'];t.ms=['Ada peluang bagus yang terlewat.']}
 const pk=a=>a[Math.random()*a.length|0];
 function say(t){const c=CO[ST.coach];if(!c||!t)return;$('cb').innerHTML='<span class="ca">'+c.a+'</span><div><b>'+c.n+'</b><br>'+t+'</div>'}
 const FEN=f=>{const[p,w,c,e]=f.split(' ');const b=[];for(const ch of p.replace(/\//g,''))/\d/.test(ch)?b.push(...Array(+ch).fill('')):b.push(ch);return{b,c:c==='-'?'':c,ep:e==='-'||!e?-1:'abcdefgh'.indexOf(e[0])+(8-+e[1])*8,w:w==='w',h:0}};
@@ -582,11 +591,9 @@ function think(X,maxD,ms,nz,q){
 ST.users=ST.users||{};
 let rec=false,cheat=false,pt=Date.now(),tc=0;
 const dur=s=>(s/3600|0)+'j '+((s/60|0)%60)+'m';
-let ONLINE=null;
-const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-function ranks(){const u=ST.users[ST.user],a=ONLINE?ONLINE.slice():Object.entries(ST.users);
+function ranks(){const u=ST.users[ST.user],a=Object.entries(ST.users);
   $('me').textContent=u?'Masuk sebagai '+ST.user+' · Elo '+u.elo+' · '+u.wins+' kemenangan':'Daftar dulu untuk mulai bermain.';
-  $('lb').innerHTML=[['🏆 Elo tertinggi',x=>x.elo,x=>x.elo],['⏱️ Paling lama bermain',x=>x.sec,x=>dur(x.sec)],['🤖 Paling banyak mengalahkan bot',x=>x.wins,x=>x.wins+' menang']].map(([t,k,f])=>'<div class="card"><h3>'+t+'</h3>'+(a.sort((p,q)=>k(q[1])-k(p[1])).slice(0,10).map(([n,x],i)=>'<div class="row"><span>'+(i+1)+'. '+esc(n)+'</span><b>'+f(x)+'</b></div>').join('')||'<p>Belum ada pemain.</p>')+'</div>').join('')}
+  $('lb').innerHTML=[['🏆 Elo tertinggi',x=>x.elo,x=>x.elo],['⏱️ Paling lama bermain',x=>x.sec,x=>dur(x.sec)],['🤖 Paling banyak mengalahkan bot',x=>x.wins,x=>x.wins+' menang']].map(([t,k,f])=>'<div class="card"><h3>'+t+'</h3>'+(a.sort((p,q)=>k(q[1])-k(p[1])).slice(0,10).map(([n,x],i)=>'<div class="row"><span>'+(i+1)+'. '+n+'</span><b>'+f(x)+'</b></div>').join('')||'<p>Belum ada pemain.</p>')+'</div>').join('')}
 $('reg').onclick=()=>{const n=$('uname').value.replace(/[<>&"']/g,'').trim();if(!n)return;ST.users[n]=ST.users[n]||{elo:1200,sec:0,wins:0};ST.user=n;$('uname').value='';apply();ranks();draw()};
 $('uname').onkeydown=e=>{if(e.key==='Enter')$('reg').click()};
 setInterval(()=>{const n=Date.now(),dt=Math.min((n-pt)/1000,5),u=ST.users[ST.user];pt=n;
@@ -600,39 +607,6 @@ addEventListener('hashchange',ranks);ranks();
 xmInit();puz();learn();coachList();
 apply();sets();bots();route();
 fresh();
-</script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script>
-// ===== ISI DUA BARIS INI DARI SUPABASE =====
-const SB_URL='https://qiarrjkvdpkdjvdeoyyc.supabase.co';
-const SB_KEY='sb_publishable_Kb4liuBfyYcKoY4MILYCOw_Os22uFmw'; // publishable / anon key, JANGAN secret key
-(()=>{
-  if(!SB_URL||!SB_KEY||!window.supabase)return;
-  const db=supabase.createClient(SB_URL,SB_KEY);
-  let last='',busy=false,n=0;
-  async function sync(){
-    if(busy)return;busy=true;
-    try{
-      const u=ST.users[ST.user];
-      if(u){
-        let {data:{session}}=await db.auth.getSession();
-        if(!session){const r=await db.auth.signInAnonymously();if(r.error)throw r.error;session=r.data.session}
-        const row={id:session.user.id,nama:ST.user,elo:u.elo,wins:u.wins,sec:Math.floor(u.sec/60)*60};
-        const sig=JSON.stringify(row);
-        if(sig!==last){const r=await db.from('vc_pemain').upsert(row);if(r.error)throw r.error;last=sig;n=0}
-      }
-      if(n++%6===0){
-        const top=await Promise.all(['elo','sec','wins'].map(k=>db.from('vc_pemain').select('id,nama,elo,sec,wins').order(k,{ascending:false}).limit(10)));
-        const m=new Map();
-        top.forEach(r=>{if(r.error)throw r.error;r.data.forEach(x=>m.set(x.id+x.nama,[x.nama,x]))});
-        ONLINE=[...m.values()];ranks();
-      }
-      $('net').textContent='Mode online: peringkat semua pemain.';
-    }catch(e){console.error(e);ONLINE=null;n=0;ranks();$('net').textContent='Gagal terhubung, menampilkan peringkat perangkat ini.'}
-    busy=false;
-  }
-  sync();setInterval(sync,5000);
-})();
 </script>
 </body>
 </html>
