@@ -590,24 +590,36 @@ function think(X,maxD,ms,nz,q){
     list=sc.sort((a,b)=>b.s-a.s);best=list[0].m;if(al>9e4)break}
   return best}
 ST.users=ST.users||{};
+const SB='https://qiarrjkvdpkdjvdeoyyc.supabase.co/rest/v1/rpc/',SK='sb_publishable_Kb4liuBfyYcKoY4MILYCOw_Os22uFmw';
+let ON=null,onMsg='menghubungkan…';
+const rpc=async(f,d)=>{const r=await fetch(SB+f,{method:'POST',headers:{apikey:SK,'Content-Type':'application/json'},body:JSON.stringify(d||{})});if(!r.ok)throw 0;return r.json()};
+const esc=t=>String(t).replace(/[<>&"']/g,c=>'&#'+c.charCodeAt(0)+';');
+async function sync(){
+  try{const n=ST.user,u=ST.users[n];let msg='online';
+    if(u){if(!u.tok){u.tok=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');apply()}
+      if(!await rpc('vc_save',{p_name:n,p_token:u.tok,p_elo:u.elo|0,p_sec:u.sec|0,p_wins:u.wins|0}))msg='nama sudah dipakai, daftar dengan nama lain'}
+    ON=(await rpc('vc_top')).map(x=>[x.name,x]);onMsg=msg}
+  catch(e){onMsg='offline (peringkat perangkat ini)'}
+  ranks()}
 let rec=false,cheat=false,pt=Date.now(),tc=0;
 const dur=s=>(s/3600|0)+'j '+((s/60|0)%60)+'m';
-function ranks(){const u=ST.users[ST.user],a=Object.entries(ST.users);
-  $('me').textContent=u?'Masuk sebagai '+ST.user+' · Elo '+u.elo+' · '+u.wins+' kemenangan':'Daftar dulu untuk mulai bermain.';
-  $('lb').innerHTML=[['🏆 Elo tertinggi',x=>x.elo,x=>x.elo],['⏱️ Paling lama bermain',x=>x.sec,x=>dur(x.sec)],['🤖 Paling banyak mengalahkan bot',x=>x.wins,x=>x.wins+' menang']].map(([t,k,f])=>'<div class="card"><h3>'+t+'</h3>'+(a.sort((p,q)=>k(q[1])-k(p[1])).slice(0,10).map(([n,x],i)=>'<div class="row"><span>'+(i+1)+'. '+n+'</span><b>'+f(x)+'</b></div>').join('')||'<p>Belum ada pemain.</p>')+'</div>').join('')}
-$('reg').onclick=()=>{const n=$('uname').value.replace(/[<>&"']/g,'').trim();if(!n)return;ST.users[n]=ST.users[n]||{elo:1200,sec:0,wins:0};ST.user=n;$('uname').value='';apply();ranks();draw()};
+function ranks(){const u=ST.users[ST.user],a=ON?ON.slice():Object.entries(ST.users);
+  $('me').textContent=u?'Masuk sebagai '+ST.user+' · Elo '+u.elo+' · '+u.wins+' kemenangan':'Daftar dulu untuk mulai bermain.';$('me').textContent+=' · '+onMsg;
+  $('lb').innerHTML=[['🏆 Elo tertinggi',x=>x.elo,x=>x.elo],['⏱️ Paling lama bermain',x=>x.sec,x=>dur(x.sec)],['🤖 Paling banyak mengalahkan bot',x=>x.wins,x=>x.wins+' menang']].map(([t,k,f])=>'<div class="card"><h3>'+t+'</h3>'+(a.sort((p,q)=>k(q[1])-k(p[1])).slice(0,10).map(([n,x],i)=>'<div class="row"><span>'+(i+1)+'. '+esc(n)+'</span><b>'+f(x)+'</b></div>').join('')||'<p>Belum ada pemain.</p>')+'</div>').join('')}
+$('reg').onclick=()=>{const n=$('uname').value.replace(/[<>&"']/g,'').trim().slice(0,20);if(!n)return;ST.users[n]=ST.users[n]||{elo:1200,sec:0,wins:0};ST.user=n;$('uname').value='';apply();ranks();draw();sync()};
 $('uname').onkeydown=e=>{if(e.key==='Enter')$('reg').click()};
 setInterval(()=>{const n=Date.now(),dt=Math.min((n-pt)/1000,5),u=ST.users[ST.user];pt=n;
   if(!u||PZ||LS||!M.length)return;
   if(!res&&!document.hidden&&!$('v-game').hidden){u.sec+=dt;if(++tc%25===0)apply()}
   if(res&&vs&&!rec){rec=true;
     if(cheat)toast('Tanpa Elo (pakai petunjuk/batalkan)','#6d6a64');
-    else{const win=res.includes((hw?'Putih':'Hitam')+' menang'),s=win?1:/^Remis/.test(res)?.5:0,d=Math.round(40*(s-1/(1+10**((BOT.r-u.elo)/400))));u.elo=Math.max(100,u.elo+d);if(win)u.wins++;toast('Elo '+(d<0?'':'+')+d+' → '+u.elo,'#5f8f2f')}
+    else{const win=res.includes((hw?'Putih':'Hitam')+' menang'),s=win?1:/^Remis/.test(res)?.5:0,d=Math.round(40*(s-1/(1+10**((BOT.r-u.elo)/400))));u.elo=Math.max(100,u.elo+d);if(win)u.wins++;setTimeout(sync,500);toast('Elo '+(d<0?'':'+')+d+' → '+u.elo,'#5f8f2f')}
     apply();ranks()}},200);
 addEventListener('hashchange',ranks);ranks();
 xmInit();puz();learn();coachList();
 apply();sets();bots();route();
 fresh();
+sync();setInterval(sync,60000);
 </script>
 </body>
 </html>
