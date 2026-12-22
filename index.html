@@ -119,7 +119,7 @@ u.fx.br{border-color:#1baca6;box-shadow:0 0 18px 6px #1baca6aa;animation-duratio
 <div class="ft"><div class="card"><h3>300 bot</h3><p>Rating 250 sampai 7000, dari si Pemula sampai Sang Legenda.</p></div>
 <div class="card"><h3>Penilaian langkah</h3><p>Brilian !!, Hebat / Bagus !, Menarik !?, Meragukan ?!, Salah ?, dan Blunder ??.</p></div>
 <div class="card"><h3>Jam catur</h3><p>3 menit, 5 menit, 10 menit, atau 15 | 10 dengan tambahan waktu.</p></div>
-<div class="card"><h3>Teka-teki dan belajar</h3><p>Skakmat dalam 1 dan 2 langkah, taktik, serta tutorial gambit.</p></div><div class="card"><h3>Pelatih virtual</h3><p>Komentar tiap langkah dan petunjuk dari Coach Bima atau Master Arkan.</p></div><div class="card"><h3>Efek dan suara</h3><p>Bidak meluncur, efek makan dan skak, konfeti, serta suara sintetis.</p></div></div></section>
+<div class="card"><h3>Teka-teki dan belajar</h3><p>Teka-teki tanpa batas, serta pelajaran pembukaan, gambit, taktik, dan akhir permainan.</p></div><div class="card"><h3>Pelatih virtual</h3><p>Komentar tiap langkah dan petunjuk dari Coach Bima atau Master Arkan.</p></div><div class="card"><h3>Efek dan suara</h3><p>Bidak meluncur, efek makan dan skak, konfeti, serta suara sintetis.</p></div></div></section>
 <section id="v-bots" class="vw" hidden><h2>Pilih lawan</h2>
 <div class="tb"><input type="search" id="bq" placeholder="Cari bot…" aria-label="Cari bot"><select id="bc" aria-label="Warna"><option value="w">Putih</option><option value="b">Hitam</option><option value="r">Acak</option></select>
 <select id="bt" aria-label="Waktu"><option value="0+0">Tanpa waktu</option><option value="180+0">3 menit</option><option value="300+0">5 menit</option><option value="600+0" selected>10 menit</option><option value="900+10">15 | 10</option></select><button id="br">Bot acak</button></div>
@@ -137,12 +137,12 @@ u.fx.br{border-color:#1baca6;box-shadow:0 0 18px 6px #1baca6aa;animation-duratio
 <div class="sm"><button id="fp">Putar</button><button id="un">Batalkan</button><button id="rs">Menyerah</button></div>
 <button id="ht">💡 Petunjuk pelatih</button><div class="cb" id="cb"></div><div class="sm" style="grid-template-columns:1fr 1fr"><button id="mn">Menu</button><button id="nw" class="pr" style="padding:8px">Main lagi</button></div>
 </aside></div></section>
-<section id="v-puz" class="vw" hidden><h2>Teka-teki</h2><p class="t" id="pg"></p><div class="pz" id="pz"></div></section>
-<section id="v-learn" class="vw" hidden><h2>Belajar catur</h2><p class="t">Pilih pelajaran, lalu gunakan tombol ‹ › di papan untuk melihat langkah demi langkah bersama pelatih.</p><div id="ln"></div></section>
+<section id="v-puz" class="vw" hidden><h2>Teka-teki</h2><p class="t" id="pg"></p><div class="tb"><button class="pr" id="pr">Lanjutkan teka-teki</button></div><div class="pz" id="pz"></div><div class="tb" style="margin-top:12px"><button id="pm">Muat lebih banyak</button></div></section>
+<section id="v-learn" class="vw" hidden><h2>Belajar catur</h2><p class="t">Pilih pelajaran, lalu gunakan tombol ‹ › di papan untuk melihat langkah demi langkah bersama pelatih.</p><div class="tb"><input type="search" id="lq" placeholder="Cari pelajaran… (mis. Alien)" aria-label="Cari pelajaran"></div><div id="ln"></div></section>
 <section id="v-coach" class="vw" hidden><h2>Pelatih</h2><p class="t">Pelatih memberi komentar tiap langkahmu, petunjuk langkah terbaik, dan membimbing teka-teki serta tutorial.</p><div class="ft" id="cl"></div></section>
 <section id="v-set" class="vw" hidden><h2>Pengaturan</h2><div class="card" id="sg"></div></section>
-<section id="v-rank" class="vw" hidden><h2>Daftar &amp; Peringkat</h2><div class="card"><p class="t" id="me"></p><div class="tb"><input type="search" id="uname" maxlength="16" placeholder="Nama pemain…" aria-label="Nama pemain"><button class="pr" id="reg">Daftar / Masuk</button></div><p class="t">Akun dan peringkat tersimpan di perangkat ini saja.</p></div><div class="ft" id="lb"></div></section>
-<section id="v-about" class="vw" hidden><h2>Tentang VARCHESS</h2><div class="card"><p class="t">VARCHESS adalah game catur gratis yang berjalan penuh di browser. Penilaian langkah dihitung dengan pencarian 3 lapis: Brilian (!!) berarti pengorbanan jitu yang tetap menjaga posisi bagus, Hebat / Bagus (!) langkah kuat yang menjaga evaluasi, Menarik (!?) langkah spekulatif berpotensi taktis, Meragukan (?!) kurang presisi, Salah (?) menurunkan evaluasi secara signifikan, dan Blunder (??) kesalahan fatal.</p><p class="t">Gambar bidak: set cburnett oleh Colin M.L. Burnett (lisensi GPL/BSD/GFDL).</p></div></section>
+<section id="v-rank" class="vw" hidden><h2>Daftar &amp; Peringkat</h2><div class="card"><p class="t" id="me"></p><div class="tb"><input type="search" id="uname" maxlength="16" placeholder="Nama pemain…" aria-label="Nama pemain"><button class="pr" id="reg">Daftar / Masuk</button></div><p class="t" id="net">Mode offline: peringkat hanya tersimpan di perangkat ini.</p></div><div class="ft" id="lb"></div></section>
+<section id="v-about" class="vw" hidden><h2>Tentang VARCHESS</h2><div class="card"><p class="t">VARCHESS adalah game catur gratis yang berjalan penuh di browser. Penilaian langkah dihitung dengan pencarian 3 lapis: Brilian (!!) berarti pengorbanan jitu yang tetap menjaga posisi bagus, Hebat / Bagus (!) langkah kuat yang menjaga evaluasi, Menarik (!?) langkah spekulatif berpotensi taktis, Meragukan (?!) kurang presisi, Salah (?) menurunkan evaluasi secara signifikan, dan Blunder (??) kesalahan fatal.</p><p class="t">Gambar bidak: set cburnett oleh Colin M.L. Burnett (lisensi GPL/BSD/GFDL).</p><p class="t"><b>Pembuat: Alvaro S.A</b></p></div></section>
 <footer>VARCHESS · Catur untuk semua</footer>
 <script>
 const $=id=>document.getElementById(id);
@@ -298,7 +298,7 @@ addEventListener('pointercancel',()=>{if(dg){if(dg.g)dg.g.remove();dg=null;draw(
 $('ov').onclick=e=>{
   const b=e.target.closest('button');
   if(b&&b.dataset.l){const m={...pend,pr:b.dataset.l};pend=null;play(m)}
-  else if(b&&b.id==='nw2')fresh();else if(b&&b.id==='pzn')pzStart((PZ.i+1)%PUZ.length);
+  else if(b&&b.id==='nw2')fresh();else if(b&&b.id==='pzn')pzStart(PZ.i+1);
   else if(b&&b.id==='vw'){ovx=true;draw()}
   else if(pend&&e.target.id==='ov'){pend=null;draw()}};
 $('ml').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.v)};
@@ -396,7 +396,70 @@ const LES=[
 {t:'Gambit Raja',k:'g',m:'e2e4 e7e5 f2f4 e5f4 g1f3 g7g5',n:{0:'Gambit adalah pengorbanan bidak demi inisiatif dan perkembangan cepat.',3:'f4! Putih menawarkan pion f untuk membuka kolom f dan menguasai pusat.',4:'Hitam menerima gambit dengan memakan pion.',5:'Putih mengembangkan kuda sambil menyiapkan serangan.',6:'Hitam menjaga pion ekstra dengan g5, tetapi melemahkan raja sendiri.'}},
 {t:'Gambit Menteri',k:'g',m:'d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5',n:{0:'Gambit paling populer: pion c ditawarkan untuk menguasai pusat.',3:'c4 menawarkan pion sayap. Ini sebenarnya bukan pengorbanan sungguhan.',4:'Hitam menerima gambit dengan dxc4.',7:'Putih tidak terburu-buru, cukup menyiapkan gajah.',9:'Bxc4: pion kembali dan Putih memimpin perkembangan.'}},
 {t:'Gambit Evans',k:'g',m:'e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4a5 d2d4',n:{0:'Gambit klasik yang dimainkan sejak abad ke-19 untuk serangan cepat.',7:'b4!? Putih mengorbankan pion sayap untuk merebut tempo.',9:'c3 menyerang gajah sambil menyiapkan d4.',11:'d4 menggempur pusat. Putih unggul perkembangan.'}},
-{t:'Gambit Dane',k:'g',m:'e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 f1c4 c3b2 c1b2',n:{0:'Putih memberi dua pion demi dua gajah yang menyorot raja Hitam.',3:'d4 membuka pusat.',5:'c3 menawarkan pion kedua.',7:'Bc4 menunjuk titik lemah f7.',9:'Bxb2: dua gajah kini menyorot raja Hitam. Kompensasi besar.'}}
+{t:'Gambit Dane',k:'g',m:'e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 f1c4 c3b2 c1b2',n:{0:'Putih memberi dua pion demi dua gajah yang menyorot raja Hitam.',3:'d4 membuka pusat.',5:'c3 menawarkan pion kedua.',7:'Bc4 menunjuk titik lemah f7.',9:'Bxb2: dua gajah kini menyorot raja Hitam. Kompensasi besar.'}},
+{t:'Mate Legal',k:'m',m:'e2e4 e7e5 g1f3 d7d6 f1c4 c8g4 b1c3 g7g6 f3e5 g4d1 c4f7 e8e7 c3d5',n:{0:'Jebakan klasik: Putih merelakan menteri demi skakmat dengan tiga bidak ringan.',9:'Kuda memakan e5! Menteri dibiarkan menggantung.',10:'Hitam tergoda memakan menteri.',13:'Kd5 skakmat! Raja aktif lawan bisa dihukum bidak ringan.'}},
+{t:'Mate Arab',k:'m',f:'7k/R7/5N2/8/8/8/8/6K1 w - - 0 1',m:'a7h7',n:{0:'Benteng dan kuda adalah pasangan mematikan di pojok.',1:'Rh7 skakmat! Kuda melindungi benteng dan menutup g8.'}},
+{t:'Mate menteri dan gajah',k:'m',f:'5rk1/5p1p/5QpB/8/8/8/8/6K1 w - - 0 1',m:'f6g7',n:{0:'Gajah di h6 menopang petak g7.',1:'Qg7 skakmat! Lindungi petak di sekitar rajamu.'}},
+{t:'Mate Boden (dua gajah)',k:'m',f:'2kr4/3p4/8/8/5B2/8/8/4KB2 w - - 0 1',m:'f1a6',n:{0:'Dua gajah menyilang bisa mengunci raja.',1:'Ba6 skakmat! Satu gajah memberi skak, yang lain menutup jalan lari.'}},
+{t:'Prinsip pembukaan',k:'o',m:'e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 e1g1 g8f6 d2d3 e8g8',n:{0:'Tiga prinsip: kuasai pusat, kembangkan bidak ringan, amankan raja.',1:'Pion e4 merebut pusat.',3:'Kembangkan kuda sambil menyerang e5.',7:'Rokade: raja aman dan benteng aktif.',10:'Kedua raja aman. Permainan tengah dimulai.'}},
+{t:'Ruy Lopez',k:'o',m:'e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7',n:{0:'Pembukaan tertua yang masih populer di level atas.',5:'Bb5 menekan kuda penjaga e5.',6:'a6 bertanya kepada gajah: tukar atau mundur?',9:'Putih rokade, tidak takut kehilangan e4 untuk sementara.'}},
+{t:'Italia (Giuoco Piano)',k:'o',m:'e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 d2d3 d7d6',n:{0:'Pembukaan tenang dan mudah dipahami.',5:'Gajah c4 mengincar f7.',7:'c3 menyiapkan d4 kelak.',10:'Posisi seimbang dengan banyak rencana.'}},
+{t:'Pertahanan Sisilia Najdorf',k:'o',m:'e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6',n:{0:'Jawaban paling tajam Hitam terhadap e4.',2:'c5 melawan pusat dari samping.',6:'Hitam menukar pion sayap dengan pion pusat.',10:'a6 mencegah bidak Putih masuk ke b5 dan menyiapkan b5.'}},
+{t:'Pertahanan Prancis',k:'o',m:'e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7',n:{0:'Pertahanan kokoh dengan rantai pion.',4:'d5 menantang pusat.',7:'Putih maju dan memperoleh ruang.',8:'Hitam akan menyerang rantai pion lewat c5.'}},
+{t:'Caro-Kann',k:'o',m:'e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5',n:{0:'Mirip Prancis, tetapi gajah c8 tidak terkurung.',4:'c6 menopang d5.',8:'Gajah keluar sebelum pion e6 dimainkan.'}},
+{t:'Sistem London',k:'o',m:'d2d4 d7d5 c1f4 g8f6 e2e3 e7e6 g1f3 f8d6 f4g3 e8g8',n:{0:'Susunan yang sama bisa dipakai melawan banyak jawaban. Cocok untuk pemula.',3:'Gajah keluar dulu sebelum e3.',9:'Bg3 menghindari pertukaran yang merusak struktur.'}},
+{t:'Pertahanan India Raja',k:'o',m:'d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 g1f3 e8g8',n:{0:'Hitam membiarkan Putih membangun pusat, lalu menyerangnya.',6:'Fianchetto: gajah menyorot diagonal panjang.',10:'Hitam siap memukul pusat dengan e5.'}},
+{t:'Pembukaan Inggris',k:'o',m:'c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 g2g3 d7d5 c4d5 f6d5',n:{0:'c4 menguasai d5 dari samping.',7:'g3 menyiapkan fianchetto.',10:'Posisi seperti Sisilia dengan warna terbalik.'}},
+{t:'Gambit Skotlandia',k:'g',m:'e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f1c4 g8f6',n:{0:'Putih menunda merebut kembali pion demi perkembangan.',7:'Bc4 alih-alih Nxd4: inilah gambitnya.',8:'Hitam mengembangkan kuda dan menyerang e4.'}},
+{t:'Gambit Smith-Morra',k:'g',m:'e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 b8c6 g1f3 d7d6 f1c4',n:{0:'Gambit agresif melawan Sisilia.',5:'c3 menawarkan pion.',11:'Bc4: benteng akan memakai kolom c dan d yang terbuka.'}},
+{t:'Gambit Budapest',k:'g',m:'d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 g1f3 b8c6',n:{0:'Gambit Hitam yang mengejutkan melawan d4.',4:'e5 mengorbankan pion.',6:'Ng4 memburu pion itu kembali.'}},
+{t:'Gambit Stafford',k:'g',m:'e2e4 e7e5 g1f3 g8f6 f3e5 b8c6 e5c6 d7c6 d2d3 f8c5',n:{0:'Penuh jebakan, populer di catur cepat. Secara teori Putih lebih baik bila teliti.',6:'Nc6 mengorbankan pion.',10:'Gajah c5 membidik f2.'}},
+{t:'Garpu kuda',k:'t',f:'r3k3/8/8/1N6/8/8/8/4K3 w - - 0 1',m:'b5c7 e8d7 c7a8',n:{0:'Garpu: satu bidak menyerang dua sasaran sekaligus.',1:'Nc7 skak sambil menyerang benteng.',3:'Benteng di a8 jatuh.'}},
+{t:'Sate (skewer)',k:'t',f:'4k2r/8/8/8/8/8/8/R3K3 w - - 0 1',m:'a1a8 e8e7 a8h8',n:{0:'Sate: bidak bernilai tinggi diserang, bidak di belakangnya jadi korban.',1:'Ra8 skak. Raja harus minggir.',3:'Benteng h8 pun termakan.'}},
+{t:'Paku (pin)',k:'t',f:'4k3/8/2n5/8/8/8/8/4KB2 w - - 0 1',m:'f1b5 e8d8 b5c6',n:{0:'Paku: bidak tidak bisa bergerak karena ada yang lebih berharga di belakangnya.',1:'Bb5 memaku kuda ke raja.',3:'Kuda yang terpaku tidak sempat kabur.'}},
+{t:'Serangan terbuka',k:'t',f:'4k3/3q4/8/8/4N3/8/8/4R1K1 w - - 0 1',m:'e4c5 e8f8 c5d7',n:{0:'Bidak yang pindah membuka serangan dari bidak di belakangnya.',1:'Kuda pindah: benteng memberi skak, kuda bebas mengincar sasaran.',3:'Kuda mengambil bidak di d7.'}},
+{t:'Mate menteri lawan raja',k:'e',f:'k7/8/2K5/8/8/8/8/1Q6 w - - 0 1',m:'b1b5 a8a7 b5b7',n:{0:'Raja dan menteri harus bekerja sama.',3:'Qb7 skakmat, dilindungi raja. Waspadai pat.'}},
+{t:'Mate benteng lawan raja',k:'e',f:'4k3/8/4K3/8/8/8/8/R7 w - - 0 1',m:'a1a8',n:{0:'Saat dua raja berhadapan, skak benteng di baris belakang mematikan.',1:'Ra8 skakmat.'}},
+{t:'Oposisi',k:'e',f:'4k3/8/8/8/4K3/4P3/8/8 w - - 0 1',m:'e4d5 e8d7 e3e4 d7e7 d5e5',n:{0:'Oposisi: raja berhadapan, pihak yang harus melangkah terpaksa mengalah.'}},
+{t:'Promosi pion',k:'e',f:'8/8/8/P7/8/4k3/8/6K1 w - - 0 1',m:'a5a6 e3d4 a6a7 d4c5 a7a8',n:{0:'Aturan kotak: jika raja lawan tak bisa masuk kotak pion, pion akan promosi.',5:'Pion menjadi menteri.'}},
+{t:'Alien Gambit',k:'g',m:'e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4g5 h7h6 g5f7 e8f7',n:{0:'Gambit nekat melawan Caro-Kann: Putih mengorbankan kuda demi menyeret raja Hitam keluar.',9:'Kg5 memancing h6.',10:'h6 mengusir kuda.',11:'Nxf7!? Inilah Alien Gambit.',12:'Raja Hitam kehilangan hak rokade. Berbahaya di catur cepat, tetapi secara teori Hitam unggul bila teliti.'}},
+{t:'Gambit Halloween',k:'g',m:'e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f3e5 c6e5 d2d4 e5c6 d4d5',n:{0:'Putih mengorbankan kuda demi pusat raksasa. Berisiko, tetapi mengejutkan.',7:'Nxe5!? Pengorbanan kuda.',9:'Pion d maju mengusir kuda.',11:'Pion pusat terus mendesak.'}},
+{t:'Gambit Latvia',k:'g',m:'e2e4 e7e5 g1f3 f7f5 f3e5 d8f6 d2d4 d7d6 e5c4 f5e4',n:{0:'Hitam membalas dengan gambit sangat agresif.',4:'f5!? melemahkan raja demi serangan.',6:'Menteri menyerang kuda.'}},
+{t:'Gambit Gajah',k:'g',m:'e2e4 e7e5 g1f3 d7d5 e4d5 f8d6 d2d4 e5e4 f3e5',n:{0:'Hitam memberi pion demi perkembangan cepat.',4:'d5!? langsung menyerang pusat.'}},
+{t:'Gambit Gading (Englund)',k:'g',m:'d2d4 e7e5 d4e5 b8c6 g1f3 d8e7 c1f4 e7b4 f4d2 b4b2',n:{0:'Gambit Hitam yang penuh jebakan melawan d4.',2:'e5!? menawarkan pion.',8:'Menteri skak dan mengincar b2.',10:'Menteri memakan b2. Putih harus teliti.'}},
+{t:'Gambit Blackmar-Diemer',k:'g',m:'d2d4 d7d5 e2e4 d5e4 b1c3 g8f6 f2f3 e4f3 g1f3',n:{0:'Putih memberi pion demi garis terbuka.',7:'f3 menawarkan pion.',9:'Kuda berkembang dan kolom f terbuka untuk benteng.'}},
+{t:'Gambit Benko',k:'g',m:'d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 b5a6 c8a6',n:{0:'Hitam memberi pion demi tekanan panjang di sayap menteri.',6:'b5! Gambit Benko.',10:'Kolom a dan b menjadi milik benteng Hitam.'}},
+{t:'Gambit Albin',k:'g',m:'d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6',n:{0:'Balasan berani terhadap Gambit Menteri.',4:'e5!? gambit balik.',6:'Pion d4 menjadi duri di posisi Putih.'}},
+{t:'Gambit Marshall',k:'g',m:'e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 c2c3 d7d5 e4d5 f6d5 f3e5 c6e5 e1e5 c7c6',n:{0:'Gambit terkenal dalam Ruy Lopez.',16:'d5! Hitam mengorbankan pion demi serangan.',22:'Hitam mendapat inisiatif kuat di sayap raja.'}},
+{t:'Gambit Raja: Muzio',k:'g',m:'e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 f1c4 g5g4 e1g1 g4f3 d1f3',n:{0:'Putih rela memberi kuda demi serangan habis-habisan.',9:'Rokade! Kuda dibiarkan.',11:'Menteri dan benteng menumpuk di kolom f.'}},
+{t:'Gambit Vienna',k:'g',m:'e2e4 e7e5 b1c3 g8f6 f2f4 d7d5 f4e5 f6e4',n:{0:'Gambit Raja versi lebih aman.',5:'f4 menyerang pusat.',6:'d5 adalah jawaban terbaik Hitam.'}},
+{t:'Gambit Sayap (Sisilia)',k:'g',m:'e2e4 c7c5 b2b4 c5b4 a2a3 d7d5',n:{0:'Pion b ditawarkan untuk menguasai pusat.',3:'b4!? mengalihkan pion c.',6:'Hitam membalas di pusat.'}},
+{t:'Gambit Fried Liver',k:'g',m:'e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 f6d5 g5f7 e8f7 d1f3',n:{0:'Pengorbanan kuda paling terkenal bagi pemula.',7:'Ng5 mengincar f7.',11:'Nxf7! Fried Liver Attack.',13:'Menteri skak dan menekan d5.'}},
+{t:'Gambit Traxler',k:'g',m:'e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 f8c5 g5f7 c5f2',n:{0:'Hitam mengabaikan ancaman di f7 dan menyerang balik.',8:'Bc5!? Traxler.',10:'Gajah berkorban di f2.'}},
+{t:'Gambit Froom',k:'g',m:'f2f4 e7e5 f4e5 d7d6 e5d6 f8d6 g1f3',n:{0:'Jawaban tajam terhadap Pembukaan Bird.',2:'e5!? menawarkan pion.',6:'Gajah mengincar h2.'}},
+{t:'Jebakan Englund',k:'j',m:'d2d4 e7e5 d4e5 b8c6 g1f3 d8e7 c1f4 e7b4 f4d2 b4b2 d2c3 f8b4 d1d2 b4c3 d2c3 b2c1',n:{0:'Jika Putih keliru menaruh gajah di c3, ia bisa langsung kalah.',11:'Bc3 adalah blunder.',12:'Gajah memaku gajah c3.',16:'Menteri ke c1 skakmat!'}},
+{t:'Jebakan Blackburne Shilling',k:'j',m:'e2e4 e7e5 g1f3 b8c6 f1c4 c6d4 f3e5 d8g5 e5f7 g5g2 h1f1 g2e4 c4e2 d4f3',n:{0:'Jebakan kuda d4 untuk menghukum pemain serakah.',7:'Putih memakan e5?',8:'Menteri menyerang kuda dan g2.',14:'Kuda ke f3 skakmat terjepit!'}},
+{t:'Jebakan Elephant',k:'j',m:'d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 c4d5 e6d5 c3d5 f6d5 g5d8 f8b4 d1d2 b4d2 e1d2 e8d8',n:{0:'Jebakan di Gambit Menteri: pin ternyata bisa dilanggar.',12:'Hitam berani memakan d5 walau menterinya terpaku.',14:'Bb4 skak! Menteri Putih harus menutup.',16:'Hitam unggul satu bidak ringan.'}},
+{t:'Jebakan Noah Ark',k:'j',m:'e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 d7d6 d2d4 b7b5 a4b3 c6d4 f3d4 e5d4 d1d4 c7c5 d4d5 c8e6 d5c6 e6d7 c6d5 c5c4',n:{0:'Gajah putih bisa terkurung pion Hitam.',14:'Qxd4? serakah.',20:'c4 mengurung gajah b3.'}},
+{t:'Jebakan Petrov',k:'j',m:'e2e4 e7e5 g1f3 g8f6 f3e5 f6e4 d1e2 e4f6 e5c6',n:{0:'Hitam meniru langkah Putih terlalu cepat.',6:'Nxe4? seharusnya d6 dulu.',9:'Nc6 serangan terbuka: skak sekaligus mengancam menteri.'}},
+{t:'Jebakan Siberia',k:'j',m:'e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 b8c6 g1f3 e7e6 f1c4 d8c7 e1g1 g8f6 d1e2 f6g4 h2h3 c6d4',n:{0:'Jebakan di Smith-Morra.',16:'Ng4 mengincar h2.',17:'h3? terlihat wajar.',18:'Nd4! Menteri h2 terancam dan menteri Putih diserang.'}},
+{t:'Skotlandia',k:'o',m:'e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 d4c6 b7c6 e4e5',n:{0:'Membuka pusat lebih awal.',5:'d4 langsung menantang e5.'}},
+{t:'Empat Kuda',k:'o',m:'e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f1b5 f8b4 e1g1 e8g8 d2d3 d7d6',n:{0:'Simetris dan aman untuk pemula.',6:'Keempat kuda sudah keluar.'}},
+{t:'Vienna',k:'o',m:'e2e4 e7e5 b1c3 g8f6 f1c4 b8c6 d2d3 f8c5',n:{0:'Kuda c3 menjaga e4 dan menyimpan opsi f4.'}},
+{t:'Pertahanan Petrov',k:'o',m:'e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 d2d4 d6d5',n:{0:'Hitam menyerang balik e4, bukan mempertahankan e5.',6:'d6 dulu, baru makan e4.'}},
+{t:'Pertahanan Philidor',k:'o',m:'e2e4 e7e5 g1f3 d7d6 d2d4 g8f6 b1c3 b8d7',n:{0:'Kokoh tetapi agak sempit.'}},
+{t:'Sisilia Naga',k:'o',m:'e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 c1e3 f8g7 f2f3 e8g8',n:{0:'Gajah g7 menjadi naga di diagonal panjang.',10:'g6 menyiapkan fianchetto.'}},
+{t:'Skandinavia',k:'o',m:'e2e4 d7d5 e4d5 d8d5 b1c3 d5a5 d2d4 g8f6 g1f3 c7c6',n:{0:'Hitam langsung menantang e4.',4:'Menteri keluar awal, lalu mundur ke a5.'}},
+{t:'Pertahanan Alekhine',k:'o',m:'e2e4 g8f6 e4e5 f6d5 d2d4 d7d6 g1f3',n:{0:'Kuda memancing pion Putih maju agar bisa diserang.'}},
+{t:'Pertahanan Pirc',k:'o',m:'e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 g1f3 f8g7',n:{0:'Hitam menyerang pusat belakangan.'}},
+{t:'Nimzo-India',k:'o',m:'d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 e2e3 e8g8',n:{0:'Gajah memaku kuda untuk mengontrol e4.'}},
+{t:'Grunfeld',k:'o',m:'d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c4d5 f6d5 e2e4 d5c3 b2c3 f8g7',n:{0:'Hitam memberi pusat lalu menggempurnya.'}},
+{t:'Pertahanan Slav',k:'o',m:'d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5',n:{0:'Menopang d5 tanpa mengurung gajah c8.'}},
+{t:'Pertahanan Belanda',k:'o',m:'d2d4 f7f5 g2g3 g8f6 f1g2 e7e6 g1f3 f8e7',n:{0:'f5 mengendalikan e4.'}},
+{t:'Catalan',k:'o',m:'d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 f8e7 g1f3 e8g8',n:{0:'Gambit Menteri bertemu fianchetto.'}},
+{t:'Reti',k:'o',m:'g1f3 d7d5 c2c4 e7e6 g2g3 g8f6 f1g2 f8e7',n:{0:'Menguasai pusat dari jauh.'}},
+{t:'Pembukaan Bird',k:'o',m:'f2f4 d7d5 g1f3 g8f6 e2e3 g7g6',n:{0:'f4 merebut kendali e5.'}},
+{t:'Serangan India Raja',k:'o',m:'g1f3 d7d5 g2g3 g8f6 f1g2 e7e6 e1g1 f8e7 d2d3 e8g8 b1d2 c7c5 e2e4',n:{0:'Susunan fleksibel dengan rencana serangan di sayap raja.'}}
 ];
 
 const CO={bima:{n:'Coach Bima',a:'🧑‍🏫',d:'Komentator heboh: energik, penuh semangat, dan suka drama di setiap langkah.',q:'Ayo, tunjukkan langkah terbaikmu!'},arkan:{n:'Master Arkan',a:'🧙',d:'Ahli strategi: tenang, sabar, dan selalu berpikir jangka panjang.',q:'Catur adalah soal kesabaran dan rencana.'}};
@@ -406,12 +469,42 @@ const pk=a=>a[Math.random()*a.length|0];
 function say(t){const c=CO[ST.coach];if(!c||!t)return;$('cb').innerHTML='<span class="ca">'+c.a+'</span><div><b>'+c.n+'</b><br>'+t+'</div>'}
 const FEN=f=>{const[p,w,c,e]=f.split(' ');const b=[];for(const ch of p.replace(/\//g,''))/\d/.test(ch)?b.push(...Array(+ch).fill('')):b.push(ch);return{b,c:c==='-'?'':c,ep:e==='-'||!e?-1:'abcdefgh'.indexOf(e[0])+(8-+e[1])*8,w:w==='w',h:0}};
 function setup(P0){tk++;vs=false;hw=true;BOT=CFG.bot;base=0;inc=0;tm=[0,0];P=P0;M=[];CK=P0.map(()=>[0,0]);sel=-1;res=null;pend=null;ovx=false;HT=null;lt=Date.now()}
-function pzStart(i){LS=null;const p=PUZ[i];setup([FEN(p.fen)]);PZ={i,p,st:0};fl=!P[0].w;upd();
+const rng=a=>()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const isMate=X=>inC(X,X.w)&&!all(X).length;
+function forces2(X,m){const n=mk(X,m),r=all(n);if(!r.length)return inC(n,n.w);
+  return r.every(y=>{const o=mk(n,y);return all(o).some(x=>isMate(mk(o,x)))})}
+function rpos(R,t){
+  const b=Array(64).fill(''),int=n=>R()*n|0,any=a=>a[int(a.length)];
+  const put=(p,f)=>{for(let k=0;k<40;k++){const s=f?f():int(64);if(s<0||s>63||b[s]||(p.toLowerCase()==='p'&&(s<8||s>55)))continue;b[s]=p;return s}return -1};
+  const bk=put('k',()=>R()<.8?int(8)+(R()<.7?0:8):int(64));
+  const near=d=>()=>{const r=(bk>>3)+int(2*d+1)-d,c=(bk&7)+int(2*d+1)-d;return r<0||r>7||c<0||c>7?-1:r*8+c};
+  put('K',t==='m2'?near(3):null);
+  if(t==='tac'){put('N');put(R()<.6?'q':'r');if(R()<.5)put('r');for(let i=int(3);i--;)put('p',near(2));for(let i=int(3);i--;)put('P')}
+  else if(t==='m1'){put(any('QQRR'));put(any('QRBN'));if(R()<.4)put(any('BNP'));for(let i=1+int(3);i--;)put('p',near(2));if(R()<.6)put(any('rbn'))}
+  else{put(any('QR'));put(any('RBN'));for(let i=int(3);i--;)put('p',near(2))}
+  const X={b,c:'',ep:-1,w:true,h:0};
+  return b.includes('K')&&!inC(X,true)&&!att(b,bk,true)?X:null}
+function sols(X,t){
+  const ms=all(X),mates=ms.filter(m=>isMate(mk(X,m)));
+  if(t==='m1')return mates.length===1?mates:null;
+  if(mates.length)return null;
+  if(t==='m2'){const o=[];for(const m of ms){if(forces2(X,m)){o.push(m);if(o.length>1)return null}}return o.length?o:null}
+  if(ms.some(m=>'qr'.includes(X.b[m.t]||'-')))return null;
+  const o=ms.filter(m=>{if(X.b[m.f]!=='N')return false;const n=mk(X,m);if(!inC(n,false))return false;
+    const r=all(n);return r.length&&r.every(y=>{if(y.t===m.t)return false;const z=mk(n,y);return all(z).some(x=>x.f===m.t&&'qr'.includes(z.b[x.t]||'-'))})});
+  return o.length?o:null}
+const toFEN=X=>{let f='';for(let r=0;r<8;r++){let e=0;for(let c=0;c<8;c++){const p=X.b[r*8+c];if(p){f+=(e||'')+p;e=0}else e++}f+=(e||'')+(r<7?'/':'')}return f+' w - - 0 1'};
+const GT={m1:'Skakmat kilat',m2:'Dua langkah maut',tac:'Garpu kuda'},GC={};
+function puzzle(i){
+  if(PUZ[i])return PUZ[i];if(GC[i])return GC[i];
+  const t=['m1','tac','m2'][i%3],R=rng(i*7919+17);
+  for(;;){const X=rpos(R,t);if(!X)continue;const s=sols(X,t);if(s)return GC[i]={fen:toFEN(X),title:GT[t],t,m:s.map(m=>[m.f,m.t])}}}
+function pzStart(i){LS=null;const p=puzzle(i);setup([FEN(p.fen)]);PZ={i,p,st:0};fl=!P[0].w;upd();
   say('Temukan '+({m1:'skakmat dalam 1 langkah',m2:'skakmat dalam 2 langkah',tac:'langkah yang memenangkan bidak'})[p.t]+'!');go2('main')}
 function pzCheck(m){
   if(!PZ||PZ.auto)return true;if(PZ.lock)return false;
   const p=PZ.p,n=mk(S,m),mt=!all(n).length&&inC(n,n.w),sol=p.m.some(x=>x[0]===m.f&&x[1]===m.t);
-  const ok=p.t==='m1'?mt:p.t==='m2'?(PZ.st?mt:sol):sol;
+  const ok=p.t==='m1'?mt:p.t==='m2'?(PZ.st?mt:forces2(S,m)):sol;
   if(!ok){toast('Belum tepat','#ca3431');snd('bl');say(TX[ST.coach]&&TX[ST.coach].w);HT=null;draw()}
   return ok}
 function pzNext(){
@@ -439,11 +532,17 @@ function xmCheck(){if(res&&vs&&BOT.x&&!PZ&&res.includes((hw?'Putih':'Hitam')+' m
 $('xb').onclick=e=>{const b=e.target.closest('button');if(b)startGame({vs:true,bot:XB.find(x=>x.i===b.dataset.x)})};
 (function(){const x=$('xm');for(let i=0;i<22;i++){const e=document.createElement('span');e.className='sn';e.textContent='❄';e.style.cssText='left:'+Math.random()*100+'%;font-size:'+(10+Math.random()*14)+'px;animation-duration:'+(5+Math.random()*6)+'s;animation-delay:-'+Math.random()*8+'s';x.append(e)}})();
 const TY={m1:'Skakmat dalam 1',m2:'Skakmat dalam 2',tac:'Taktik: menangkan bidak'};
-function puz(){$('pg').textContent='Selesai '+ST.solved.length+' dari '+PUZ.length+' teka-teki.';
-  $('pz').innerHTML=PUZ.map((p,i)=>'<button data-i="'+i+'"><b>'+(i+1)+'. '+p.title+'</b><small>'+TY[p.t]+(ST.solved.includes(i)?' <span class="ok">✓ selesai</span>':'')+'</small></button>').join('')}
+let shown=12;
+function puz(){$('pg').textContent='Teka-teki tidak terbatas. Sudah kamu selesaikan: '+ST.solved.length+'.';
+  let h='';for(let i=0;i<shown;i++){const t=i<PUZ.length?PUZ[i].t:['m1','tac','m2'][i%3],n=i<PUZ.length?PUZ[i].title:GT[t];
+    h+='<button data-i="'+i+'"><b>'+(i+1)+'. '+n+'</b><small>'+TY[t]+(ST.solved.includes(i)?' <span class="ok">✓ selesai</span>':'')+'</small></button>'}
+  $('pz').innerHTML=h}
+$('pm').onclick=()=>{shown+=12;puz()};
+$('pr').onclick=()=>{let i=0;while(ST.solved.includes(i))i++;pzStart(i)};
 $('pz').onclick=e=>{const b=e.target.closest('button');if(b)pzStart(+b.dataset.i)};
 function learn(){const g=k=>LES.map((l,i)=>l.k===k?'<button data-i="'+i+'"><b>'+l.t+'</b><small>'+l.n[0]+'</small></button>':'').join('');
-  $('ln').innerHTML='<h3>Skakmat</h3><div class="pz">'+g('m')+'</div><h3 style="margin-top:18px">Gambit</h3><div class="pz">'+g('g')+'</div>'}
+  $('ln').innerHTML=[['o','Pembukaan'],['g','Gambit'],['j','Jebakan pembukaan'],['t','Taktik'],['m','Skakmat'],['e','Akhir permainan']].map(([k,t])=>'<h3 style="margin-top:18px">'+t+'</h3><div class="pz">'+g(k)+'</div>').join('')}
+$('lq').oninput=()=>{const q=$('lq').value.toLowerCase();document.querySelectorAll('#ln button').forEach(b=>b.hidden=!b.textContent.toLowerCase().includes(q));document.querySelectorAll('#ln .pz').forEach(d=>d.previousElementSibling.hidden=!d.querySelector('button:not([hidden])'))};
 $('ln').onclick=e=>{const b=e.target.closest('button');if(b)lessonStart(+b.dataset.i)};
 function coachList(){$('cl').innerHTML=Object.keys(CO).map(k=>'<div class="card"><div class="ca" style="font-size:44px">'+CO[k].a+'</div><h3>'+CO[k].n+'</h3><p>'+CO[k].d+'</p><p style="margin:8px 0"><i>“'+CO[k].q+'”</i></p><button data-c="'+k+'"'+(ST.coach===k?' class="pr"':'')+'>'+(ST.coach===k?'Pelatih aktif':'Pilih')+'</button></div>').join('')+'<div class="card"><h3>Tanpa pelatih</h3><p>Matikan komentar dan balasan pelatih.</p><button data-c="off" style="margin-top:8px">'+(ST.coach==='off'?'Aktif':'Pilih')+'</button></div>'}
 $('cl').onclick=e=>{const b=e.target.closest('[data-c]');if(b){ST.coach=b.dataset.c;apply();coachList();sets();say(CO[ST.coach]&&CO[ST.coach].q)}};
@@ -483,9 +582,11 @@ function think(X,maxD,ms,nz,q){
 ST.users=ST.users||{};
 let rec=false,cheat=false,pt=Date.now(),tc=0;
 const dur=s=>(s/3600|0)+'j '+((s/60|0)%60)+'m';
-function ranks(){const u=ST.users[ST.user],a=Object.entries(ST.users);
+let ONLINE=null;
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function ranks(){const u=ST.users[ST.user],a=ONLINE?ONLINE.slice():Object.entries(ST.users);
   $('me').textContent=u?'Masuk sebagai '+ST.user+' · Elo '+u.elo+' · '+u.wins+' kemenangan':'Daftar dulu untuk mulai bermain.';
-  $('lb').innerHTML=[['🏆 Elo tertinggi',x=>x.elo,x=>x.elo],['⏱️ Paling lama bermain',x=>x.sec,x=>dur(x.sec)],['🤖 Paling banyak mengalahkan bot',x=>x.wins,x=>x.wins+' menang']].map(([t,k,f])=>'<div class="card"><h3>'+t+'</h3>'+(a.sort((p,q)=>k(q[1])-k(p[1])).slice(0,10).map(([n,x],i)=>'<div class="row"><span>'+(i+1)+'. '+n+'</span><b>'+f(x)+'</b></div>').join('')||'<p>Belum ada pemain.</p>')+'</div>').join('')}
+  $('lb').innerHTML=[['🏆 Elo tertinggi',x=>x.elo,x=>x.elo],['⏱️ Paling lama bermain',x=>x.sec,x=>dur(x.sec)],['🤖 Paling banyak mengalahkan bot',x=>x.wins,x=>x.wins+' menang']].map(([t,k,f])=>'<div class="card"><h3>'+t+'</h3>'+(a.sort((p,q)=>k(q[1])-k(p[1])).slice(0,10).map(([n,x],i)=>'<div class="row"><span>'+(i+1)+'. '+esc(n)+'</span><b>'+f(x)+'</b></div>').join('')||'<p>Belum ada pemain.</p>')+'</div>').join('')}
 $('reg').onclick=()=>{const n=$('uname').value.replace(/[<>&"']/g,'').trim();if(!n)return;ST.users[n]=ST.users[n]||{elo:1200,sec:0,wins:0};ST.user=n;$('uname').value='';apply();ranks();draw()};
 $('uname').onkeydown=e=>{if(e.key==='Enter')$('reg').click()};
 setInterval(()=>{const n=Date.now(),dt=Math.min((n-pt)/1000,5),u=ST.users[ST.user];pt=n;
@@ -499,6 +600,39 @@ addEventListener('hashchange',ranks);ranks();
 xmInit();puz();learn();coachList();
 apply();sets();bots();route();
 fresh();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+// ===== ISI DUA BARIS INI DARI SUPABASE =====
+const SB_URL='https://qiarrjkvdpkdjvdeoyyc.supabase.co';
+const SB_KEY='sb_publishable_Kb4liuBfyYcKoY4MILYCOw_Os22uFmw'; // publishable / anon key, JANGAN secret key
+(()=>{
+  if(!SB_URL||!SB_KEY||!window.supabase)return;
+  const db=supabase.createClient(SB_URL,SB_KEY);
+  let last='',busy=false,n=0;
+  async function sync(){
+    if(busy)return;busy=true;
+    try{
+      const u=ST.users[ST.user];
+      if(u){
+        let {data:{session}}=await db.auth.getSession();
+        if(!session){const r=await db.auth.signInAnonymously();if(r.error)throw r.error;session=r.data.session}
+        const row={id:session.user.id,nama:ST.user,elo:u.elo,wins:u.wins,sec:Math.floor(u.sec/60)*60};
+        const sig=JSON.stringify(row);
+        if(sig!==last){const r=await db.from('vc_pemain').upsert(row);if(r.error)throw r.error;last=sig;n=0}
+      }
+      if(n++%6===0){
+        const top=await Promise.all(['elo','sec','wins'].map(k=>db.from('vc_pemain').select('id,nama,elo,sec,wins').order(k,{ascending:false}).limit(10)));
+        const m=new Map();
+        top.forEach(r=>{if(r.error)throw r.error;r.data.forEach(x=>m.set(x.id+x.nama,[x.nama,x]))});
+        ONLINE=[...m.values()];ranks();
+      }
+      $('net').textContent='Mode online: peringkat semua pemain.';
+    }catch(e){console.error(e);ONLINE=null;n=0;ranks();$('net').textContent='Gagal terhubung, menampilkan peringkat perangkat ini.'}
+    busy=false;
+  }
+  sync();setInterval(sync,5000);
+})();
 </script>
 </body>
 </html>
